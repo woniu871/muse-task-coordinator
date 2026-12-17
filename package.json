@@ -5,7 +5,7 @@
   "scripts": {
     "test": "node --test test/*.test.mjs",
     "dev": "wrangler dev",
-    "deploy": "wrangler deploy"
+    "deploy": "npx --yes wrangler deploy"
   },
   "cloudflare": {
     "bindings": {
