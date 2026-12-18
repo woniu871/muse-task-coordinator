@@ -1,5 +1,5 @@
 {
-  "name": "muse-task-coordinator",
+  "name": "muse-task-coordinator-worker",
   "private": true,
   "type": "module",
   "scripts": {
